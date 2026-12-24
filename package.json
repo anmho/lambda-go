@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@aws-cdk/aws-lambda-go-alpha": "^2.158.0-alpha.0",
-    "aws-cdk-lib": "2.158.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "^10.0.0",
     "dotenv": "^16.4.5",
     "source-map-support": "^0.5.21",
